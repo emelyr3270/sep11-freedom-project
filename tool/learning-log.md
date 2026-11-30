@@ -65,6 +65,40 @@ alternate: true
 <p> loop: true, repeats the animation on a loop </p>
 <p> alternate: true, this makes the animation shape switch directions everytime it repeats</p>
 
+11/29/26
+
+##### How to animte words!!
+
+###### JSS:
+
+```
+const { words } = splitText('p', {
+  words: { wrap: 'clip' },
+})
+
+animate(words, {
+  y: [
+    { to: ['100%', '0%'] },
+    { to: '-100%', delay: 750, ease: 'in(3)' }
+  ],
+  duration: 750,
+  ease: 'out(3)',
+  delay: stagger(100),
+  loop: true,
+});
+```
+
+##### HTML
+
+```
+<div class="docs-demo-html">
+  <div class="large centered row">
+    <p class="text-xl">Hello World<br>My Name is Emely</p>
+  </div>
+  <div class="small row"></div>
+</div>
+```
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
