@@ -69,7 +69,7 @@ alternate: true
 
 ##### How to animte words!!
 
-###### JSS:
+##### JSS:
 
 ```
 const { words } = splitText('p', {
